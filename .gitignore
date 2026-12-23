@@ -1,0 +1,12 @@
+/pkg/
+/src/
+*.pkg.tar.*
+*.log
+
+# Wallpaper candidates: render output for picking, not sources. Chosen ones are
+# copied into maze-wallpaper-collection/usr/share/wallpapers/; the generators stay tracked.
+design/wallpapers/adaylar*/
+design/wallpapers/live-svg/*/
+__pycache__/
+.ruff_cache/
+*.py[cod]
